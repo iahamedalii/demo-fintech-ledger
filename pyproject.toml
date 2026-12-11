@@ -1,0 +1,9 @@
+[project]
+name = "demo-fintech-ledger"
+version = "1.0.0"
+description = "Polyglot double-entry ledger, bank reconciliation, and statement exporter (AI Coding Harness Demo #3)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

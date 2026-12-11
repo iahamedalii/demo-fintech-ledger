@@ -1,0 +1,9 @@
+{
+  "name": "demo-fintech-ledger-reporter",
+  "version": "1.0.0",
+  "description": "Node.js statement formatter and RFC-4180 CSV exporter for demo-fintech-ledger",
+  "type": "module",
+  "scripts": {
+    "test": "node --test reporter/*.test.js"
+  }
+}
